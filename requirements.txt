@@ -3,10 +3,12 @@
 --extra-index-url https://download.pytorch.org/whl/cu124
 
 torch==2.6.0
+torchaudio==2.6.0
 gradio==5.44.0
 moviepy==2.1.2
 fastapi==0.115.12
 pydantic==2.11.0
 pyannote.audio==3.3.2
+matplotlib
 faster-whisper==1.1.1
 whisperx==3.4.2
